@@ -7,12 +7,14 @@ implements Discountable{
     private double discountedPrice;
 
     public DigitalProduct() {
+        this.discountedPrice = 0.0;
     }
 
     public DigitalProduct(Long id, String name, double price, String downloadUrl, double fileSizeMB){
         super(id, name, price);
         this.downloadUrl = downloadUrl;
         this.fileSizeMB = fileSizeMB;
+        this.discountedPrice = price;
     }
 
     public String getDownloadUrl(){
@@ -31,6 +33,9 @@ implements Discountable{
 
     @Override
     public void applyDiscount(double rate) {
+        if(rate < 0 || rate > 0.20){
+            throw new IllegalArgumentException("Discount must be between 0 and 20%");
+        }
         discountedPrice = getPrice() * (1-rate);
     }
 
