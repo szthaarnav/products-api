@@ -11,7 +11,6 @@ import java.util.Optional;
 
 @Service
 public class ProductService {
-    private Long nextId = 1L;
     private final ProductRepository repository;
     public ProductService(ProductRepository repository){
         this.repository = repository;

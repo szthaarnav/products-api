@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="POST /products" id="post-products-seq">
+    <mxGraphModel dx="985" dy="539" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="480" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2i10gOuff4LtyzgBMTR-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590.2499999999998" y="460" />
+            </Array>
+            <mxPoint x="589.75" y="460" as="sourcePoint" />
+            <mxPoint x="590.2499999999998" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2i10gOuff4LtyzgBMTR-3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820.2499999999998" y="460" />
+            </Array>
+            <mxPoint x="819.75" y="460" as="sourcePoint" />
+            <mxPoint x="820.2499999999998" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2i10gOuff4LtyzgBMTR-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360.4999999999998" y="460" />
+            </Array>
+            <mxPoint x="360" y="460" as="sourcePoint" />
+            <mxPoint x="360.4999999999998" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="client-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=45;rounded=1;arcSize=12;fillColor=#606c7a;strokeColor=none;fontColor=#ffffff;fontFamily=Courier New;fontStyle=1;fontSize=13;lifelineDashed=1;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Client" vertex="1">
+          <mxGeometry height="380" width="180" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=45;rounded=1;arcSize=12;fillColor=#0c2340;strokeColor=none;fontColor=#ffffff;fontFamily=Courier New;fontStyle=1;fontSize=13;lifelineDashed=1;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductController" vertex="1">
+          <mxGeometry height="380" width="180" x="270" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-act" parent="controller-lifeline" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#ffffff;strokeColor=#334155;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="250" width="10" x="85" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="service-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=45;rounded=1;arcSize=12;fillColor=#0c2340;strokeColor=none;fontColor=#ffffff;fontFamily=Courier New;fontStyle=1;fontSize=13;lifelineDashed=1;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductService" vertex="1">
+          <mxGeometry height="380" width="180" x="500" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="service-act" parent="service-lifeline" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#ffffff;strokeColor=#334155;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="150" width="10" x="85" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="repository-lifeline" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=45;rounded=1;arcSize=12;fillColor=#0c2340;strokeColor=none;fontColor=#ffffff;fontFamily=Courier New;fontStyle=1;fontSize=13;lifelineDashed=1;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductRepository" vertex="1">
+          <mxGeometry height="380" width="180" x="730" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="repository-act" parent="repository-lifeline" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#ffffff;strokeColor=#334155;strokeWidth=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="85" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="msg-1" edge="1" parent="1" source="client-lifeline" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="controller-act" value="POST /products {name, price}">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="242.25" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-2" edge="1" parent="1" source="controller-act" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="service-act" value="addProduct(product)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-3" edge="1" parent="1" source="service-act" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="repository-act" value="save(product)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-4" edge="1" parent="1" source="repository-act" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="service-act" value="savedProduct (id assigned)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="306" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-5" edge="1" parent="1" source="service-act" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="controller-act" value="savedProduct">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475" y="355.9999999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-6" edge="1" parent="1" source="controller-act" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;strokeColor=#1e293b;strokeWidth=1.2;fontFamily=Courier New;fontSize=12;fontColor=#1e293b;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="client-lifeline" value="201 Created {id, name, price}">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="242.25" y="406" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2i10gOuff4LtyzgBMTR-1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="126" y="459" />
+            </Array>
+            <mxPoint x="125.50000000000023" y="459" as="sourcePoint" />
+            <mxPoint x="126" y="129" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KpFJ-AXGKbDQD9ZXFo6o-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;POST /products&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="170" x="390" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
